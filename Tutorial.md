@@ -13,9 +13,9 @@ The initial structure of the `module.json` is as follows
 ```
 {
 "mymodule": [
-{
-//entries...
-}
+ {
+ //entries...
+ }
 ],
 "anothermodule": [
 
@@ -37,5 +37,16 @@ A Header entry allows you to override the default properties of the header of a 
 }
 ```
 
+A StringValue entry displays a line of text on the dashboard
+
+```
+{
+  "type": "stringvalue",
+  "data": {
+     "prefice": <Line of text that will appear before this entry>,
+     "key": "/UniqueID/Key", //Location for the NetworkTable value to display (ex. /SmartDashboard/robotPhase )
+     "id": //value for the css id for theming
+  } 
+}
 
 
