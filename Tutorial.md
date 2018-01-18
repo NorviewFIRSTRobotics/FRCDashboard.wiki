@@ -10,7 +10,7 @@ To start creating this a `modules.json` file should be created in the user's hom
   Linux: this is located at `/home/$user/modules.json`
 
 The initial structure of the `module.json` is as follows
-```json
+```
 {
 "mymodule": [
 {
@@ -27,7 +27,7 @@ A basic Entry consists of a type value and a data object, all subclass of Entry 
 The existing Entries include Header, StringValue, NumberValue, Selector, Graph, and Camera.
 
 A Header entry allows you to override the default properties of the header of a Module.
-```json
+```
 {
   "type": "header",
   "data": {
