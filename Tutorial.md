@@ -22,3 +22,20 @@ The initial structure of the `module.json` is as follows
 ]
 }
 ```
+
+A basic Entry consists of a type value and a data object, all subclass of Entry follow this struct.
+The existing Entries include Header, StringValue, NumberValue, Selector, Graph, and Camera.
+
+A Header entry allows you to override the default properties of the header of a Module.
+```json
+{
+  "type": "header",
+  "data": {
+    "background": <css background entry>, //can contain a color or even an image url
+    "color": <css text color entry>
+  }
+}
+```
+
+
+
