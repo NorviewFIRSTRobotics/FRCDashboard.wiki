@@ -50,11 +50,11 @@ A StringValue entry displays a line of text on the dashboard
 }
 ```
 
-A StringValue entry displays a line of text on the dashboard
+A NumberValue entry displays a number value on the dashboard
 
 ```
 {
-  "type": "stringvalue",
+  "type": "numbervalue",
   "data": {
      "prefice": <Line of text that will appear before this entry>,
      "key": "/UniqueID/Key", //Location for the NetworkTable value to display (ex. /SmartDashboard/robotPhase )
